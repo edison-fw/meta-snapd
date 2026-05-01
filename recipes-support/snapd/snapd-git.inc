@@ -4,7 +4,7 @@ PR = "r0"
 BASEPV = "2.63"
 SRC_URI = "git://github.com/snapcore/snapd.git;protocol=https;branch=release/${BASEPV};destsuffix=git/"
 PV = "${BASEPV}+git${SRCPV}"
-S = "${WORKDIR}/git"
+S = "${UNPACKDIR}/git"
 
 SRCREV = "40efd81c2f35213eabf2df83fb9efabe88fa124e"
 
