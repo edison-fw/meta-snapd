@@ -9,6 +9,7 @@ It is not always trivial to execute go run in a cross compilation environment
 such as Yocto. For this reason, generate asserts.info upfront on the host.
 
 Signed-off-by: Maciek Borzecki <maciek.borzecki@gmail.com>
+Upstream-Status: Pending
 ---
  data/asserts.info | 1 +
  mkversion.sh      | 6 +++++-
@@ -36,6 +37,6 @@ index d563ba2..20051db 100755
 +else
 +    fmts=$(cat ./data/asserts.info)
 +fi
- 
+
  cat <<EOF > "$PKG_BUILDDIR/data/info"
  VERSION=$v
